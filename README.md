@@ -16,7 +16,7 @@ An elegant and responsive navigation menu built with HTML, CSS, and JavaScript t
 - [Customization](#customization)
 - [Browser Support](#browser-support)
 - [Contributing](#contributing)
-- [License](#license)
+
 
 ## ✨ Features
 
